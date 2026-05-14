@@ -1,0 +1,401 @@
+.app-shell {
+  min-height: 100svh;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(244, 248, 240, 0.95)),
+    var(--bg);
+}
+
+.hero-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+  align-items: center;
+  gap: 56px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 28px 28px;
+}
+
+.hero-copy {
+  text-align: left;
+}
+
+.eyebrow,
+.section-kicker {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-copy h1 {
+  max-width: 680px;
+  margin: 0;
+}
+
+.hero-text {
+  max-width: 590px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 1.04rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+button {
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.68;
+}
+
+.primary-button,
+.secondary-button,
+.full-button,
+.text-button {
+  min-height: 44px;
+  border-radius: 8px;
+  font-weight: 800;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    background 180ms ease;
+}
+
+.primary-button,
+.full-button {
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 12px 26px rgba(42, 126, 76, 0.22);
+}
+
+.secondary-button,
+.text-button {
+  background: #edf4e8;
+  color: var(--accent-strong);
+}
+
+.primary-button,
+.secondary-button {
+  padding: 0 18px;
+}
+
+.full-button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 0 18px;
+}
+
+.text-button {
+  min-height: 38px;
+  padding: 0 14px;
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.full-button:hover,
+.text-button:hover {
+  transform: translateY(-1px);
+}
+
+.hero-visual {
+  min-height: 360px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background:
+    linear-gradient(145deg, rgba(43, 117, 74, 0.92), rgba(138, 168, 82, 0.72)),
+    #dcead3;
+  box-shadow: var(--shadow);
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  mix-blend-mode: soft-light;
+  transform: scale(1.08);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.95fr) minmax(320px, 1fr);
+  gap: 18px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 18px 28px 52px;
+}
+
+.upload-panel,
+.result-panel,
+.tips-panel {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--soft-shadow);
+}
+
+.upload-panel,
+.result-panel {
+  padding: 22px;
+}
+
+.panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panel-header h2,
+.tips-panel h2 {
+  margin: 0;
+}
+
+.drop-zone {
+  position: relative;
+  display: grid;
+  min-height: 330px;
+  overflow: hidden;
+  place-items: center;
+  border: 1px dashed #a4bea2;
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(236, 245, 229, 0.9), rgba(255, 255, 255, 0.92)),
+    #f5f9f1;
+}
+
+.drop-zone input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.drop-content {
+  display: grid;
+  max-width: 260px;
+  justify-items: center;
+  gap: 8px;
+  padding: 28px;
+  text-align: center;
+}
+
+.upload-mark {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border-radius: 50%;
+  background: #dcebd6;
+  color: var(--accent-strong);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.drop-title {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.drop-note,
+.file-row,
+.mini-stat span,
+.confidence-top span,
+.tips-panel li {
+  color: var(--muted);
+}
+
+.preview-image {
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  object-fit: cover;
+}
+
+.file-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 26px;
+  margin-top: 14px;
+  font-size: 0.9rem;
+}
+
+.status-message {
+  margin-top: 12px;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.error {
+  color: #b42318;
+}
+
+.status-pill {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: #edf4e8;
+  color: var(--accent-strong);
+  padding: 7px 11px;
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.status-pill.ready {
+  background: #e1f3df;
+}
+
+.confidence-box,
+.care-box,
+.mini-stat {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fbfdf8;
+}
+
+.confidence-box {
+  padding: 18px;
+}
+
+.confidence-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.confidence-top strong {
+  color: var(--text);
+}
+
+.meter {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e4ecd9;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #2a7e4c, #a5bd4d);
+  transition: width 320ms ease;
+}
+
+.care-box {
+  margin-top: 14px;
+  padding: 18px;
+}
+
+.care-box p:last-child {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.health-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.mini-stat {
+  padding: 14px;
+}
+
+.mini-stat span,
+.mini-stat strong {
+  display: block;
+}
+
+.mini-stat strong {
+  margin-top: 6px;
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+.tips-panel {
+  grid-column: 1 / -1;
+  padding: 20px 22px;
+}
+
+.tips-panel ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tips-panel li {
+  min-height: 54px;
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  background: #f7faf3;
+  padding: 12px 14px;
+}
+
+@media (max-width: 860px) {
+  .hero-section,
+  .workspace {
+    grid-template-columns: 1fr;
+    padding-inline: 18px;
+  }
+
+  .hero-section {
+    gap: 28px;
+    padding-top: 30px;
+  }
+
+  .hero-visual,
+  .hero-visual img {
+    min-height: 240px;
+  }
+
+  .drop-zone,
+  .preview-image {
+    min-height: 260px;
+  }
+
+  .health-grid,
+  .tips-panel ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .primary-button,
+  .secondary-button {
+    width: 100%;
+  }
+
+  .panel-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .text-button {
+    width: fit-content;
+  }
+}
